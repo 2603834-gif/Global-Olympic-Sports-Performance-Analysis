@@ -1,62 +1,44 @@
-Global Olympic Sports Performance Analysis
+# Global Olympic Sports Performance Analysis
 
-Project Overview
+## Overview
 
-The Global Olympic Sports Performance Analysis project is a data analysis and visualization-based web application developed to explore Olympic sports performance across different countries, athletes and events.
+A web-based analytical project that explores the history and achievements of the Olympic Games. It brings together information about participating nations, athletes and sporting events to highlight patterns in international sports performance.
 
-The project aims to present meaningful insights about Olympic Games through interactive dashboards and data storytelling. It helps users understand sports performance, compare countries and explore important trends.
+The project uses data visualization to turn Olympic statistics into insights that are easier to explore and understand.
 
-Objectives of the Project
+## What the Project Offers
 
-The main objectives are:
+- Exploration of Olympic sporting events and achievements.
+- Comparison of performance across participating countries.
+- Insights into athlete accomplishments.
+- Identification of patterns in sports performance.
+- Visual presentation of Olympic data and findings.
 
-- To analyze global Olympic sports performance.
-- To compare the performance of different countries.
-- To explore athlete achievements and sports trends.
-- To identify important patterns through data visualization.
-- To present complex Olympic data in a simple and understandable format.
-- To provide an interactive platform for exploring Olympic insights.
+## Website Components
 
-Technologies Used
+- **Home:** Introduction to the Olympic analysis platform.
+- **Dashboard:** Visual exploration of Olympic performance data.
+- **Story:** A presentation of key observations and findings.
 
-- Python
-- Flask
-- HTML
-- CSS
-- Data Visualization
-- Tableau (if used in the project)
+## Technology Stack
 
-Project Features
+Python · Flask · HTML · CSS · Tableau (if used)
 
-1. Home Page – Introduction to the Olympic Sports Performance Analysis project.
-2. Dashboard – Displays Olympic sports performance through interactive visualizations.
-3. Story – Presents important insights and findings through data storytelling.
+## Running Locally
 
-Project Structure
+```bash
+pip install flask
+python app.py
+```
 
-- "app.py" – Main Flask application.
-- "index.html" – Home page.
-- "dashboard.html" – Dashboard page.
-- "story.html" – Story and insights page.
+Open `http://127.0.0.1:5000/` in your browser.
 
-How to Run
+## Project Files
 
-1. Install Python on your system.
+- `app.py` – Flask application.
+- `templates/` – HTML page templates.
+- `static/` – Website styling and static resources.
 
-2. Install Flask using:
-   
-   "pip install flask"
+## Project Objective
 
-3. Open the project folder in VS Code.
-
-4. Run the application:
-   
-   "python app.py"
-
-5. Open your browser and visit:
-   
-   "http://127.0.0.1:5000/"
-
-Conclusion
-
-This project combines data analysis, visualization and web development to present global Olympic sports performance insights in an interactive and user-friendly format. It helps users explore Olympic trends and understand sports performance across the world.
+To make Olympic sports information more accessible through data exploration, country-wise comparisons and visual storytelling, demonstrating the role of technology in understanding global sporting achievements.
